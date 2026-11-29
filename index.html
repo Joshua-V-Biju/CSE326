@@ -5,478 +5,317 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CSE326 Internet Programming Project: Local Souvenir & Handmade Handicraft Artisan Market Guide by Vazha Byte.">
   <title>Artisan Heritage | Local Handicraft Market &amp; Fair Price Guide</title>
-  
-  <!-- Browser Tab Favicon (Standard HTML5 <link> tag as per CSE326 Unit 1) -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
-  <!-- External CSS Stylesheet (CSE326 Unit 3 External Style Linking) -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Top Banner Bar -->
-  <div class="top-bar">
+  <!-- Top Announcement -->
+  <div class="top-notice">
     Authentic Indian Handicrafts &bull; Verified GI Tag Artisans &bull; Transparent Fair-Price Guarantee
   </div>
 
   <!-- Header -->
   <header>
-    <div class="brand-wrap">
-      <!-- Minimalist Emblem using SVG circle & line -->
-      <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">
+    <div class="brand">
+      <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true">
         <circle cx="50" cy="50" r="46" fill="#6b1426" stroke="#e5b382" stroke-width="3"/>
         <circle cx="50" cy="50" r="38" fill="none" stroke="#e5b382" stroke-width="1.5" stroke-dasharray="3,3"/>
         <line x1="26" y1="50" x2="74" y2="50" stroke="#ffffff" stroke-width="3"/>
         <text x="50" y="55" font-family="Georgia, serif" font-size="16" fill="#ffffff" font-weight="bold" text-anchor="middle">GI</text>
       </svg>
       <div>
-        <div class="brand-title">Artisan Soul &amp; Heritage</div>
-        <span class="brand-tag">Handmade Crafts &amp; Fair Price Guide</span>
+        <h1>Artisan Soul &amp; Heritage</h1>
+        <span>Handmade Crafts &amp; Fair Price Guide</span>
       </div>
     </div>
-
-    <div>
-      <a href="https://wa.me/917012767546" target="_blank" class="btn-verify" style="padding: 8px 16px;">
-        WhatsApp Project Lead &rarr;
-      </a>
-    </div>
+    <a href="https://wa.me/917012767546" target="_blank" class="btn-buy" style="max-width: 190px;">WhatsApp Lead &rarr;</a>
   </header>
 
-  <!-- Sticky Navigation -->
+  <!-- Navigation -->
   <nav aria-label="Main Navigation">
     <ul>
       <li><a href="#categories">Categories</a></li>
       <li><a href="#showcase">Craft Showcase</a></li>
       <li><a href="#workshops">Workshops</a></li>
       <li><a href="#prices">Price Benchmark</a></li>
-      <li><a href="#inquiry">Fair-Price Check</a></li>
+      <li><a href="#inquiry">Inquiry Form</a></li>
     </ul>
   </nav>
 
-  <!-- Visual Hero Banner (Artisan Soul Aesthetic) -->
-  <div class="container" style="padding-bottom: 0;">
-    <div class="hero-banner">
-      <div class="hero-img-col">
-        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=80" alt="Weaving threads on a traditional handloom" width="300" height="320">
-      </div>
-      <div class="hero-center-col">
-        <h1>From Loom to Luxury &mdash; Handloom Elegance Awaits.</h1>
-        <hr class="hero-divider">
-        <p style="font-size: 0.95rem; color: #fcefe6; margin-bottom: 14px;">
-          Expertly Curated, Affordably Priced to Fit Your Every Need.
-        </p>
-        <a href="#showcase" class="btn-pill">Explore Now</a>
-      </div>
-      <div class="hero-img-col">
-        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Artisan carving intricate wooden crafts" width="300" height="320">
-      </div>
-    </div>
-  </div>
-
   <main class="container">
 
-    <!-- Pillar 1: Categories Photo Grid -->
+    <!-- Hero Section -->
+    <div class="hero">
+      <h2>From Loom to Luxury &mdash; Handloom Elegance Awaits</h2>
+      <p>Expertly Curated, Affordably Priced to Fit Your Every Need.</p>
+      <a href="#showcase" class="btn-pill">Explore Crafts</a>
+    </div>
+
+    <!-- Pillar 1: Categories Directory -->
     <section id="categories">
-      <h2>Categories</h2>
-      <p class="section-subtitle">A Curated Selection of Authentic Indian Craft Disciplines</p>
-
-      <div class="categories-grid">
-        <!-- 1. Handloom Textiles -->
-        <article class="category-tile">
-          <figure>
-            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80" alt="Handwoven Indian silk and wool textiles" width="250" height="200">
-          </figure>
-          <div class="category-tile-body">
+      <h2>Handicraft Categories</h2>
+      <p class="sub-title">A Curated Selection of Traditional Disciplines</p>
+      
+      <div class="cat-grid">
+        <article class="cat-card">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80" alt="Handloom textiles">
+          <div class="cat-card-body">
             <h3>Handloom Textiles</h3>
-            <p>Pashmina, Chanderi, Ikat &amp; Khadi</p>
-            <a href="#showcase" class="category-link">Explore Handloom &rarr;</a>
+            <p>Pashmina, Chanderi &amp; Khadi</p>
           </div>
         </article>
 
-        <!-- 2. Ceramic Pottery -->
-        <article class="category-tile">
-          <figure>
-            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=500&q=80" alt="Jaipur blue pottery glazed ceramics" width="250" height="200">
-          </figure>
-          <div class="category-tile-body">
+        <article class="cat-card">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=500&q=80" alt="Ceramic pottery">
+          <div class="cat-card-body">
             <h3>Ceramic Pottery</h3>
-            <p>Jaipur Blue Pottery &amp; Terracotta</p>
-            <a href="#showcase" class="category-link">Explore Pottery &rarr;</a>
+            <p>Jaipur Blue &amp; Terracotta</p>
           </div>
         </article>
 
-        <!-- 3. Wood Carvings -->
-        <article class="category-tile">
-          <figure>
-            <img src="https://images.unsplash.com/photo-1582582494705-f8ce0b0c24f0?auto=format&fit=crop&w=500&q=80" alt="Hand-carved rosewood artifacts" width="250" height="200">
-          </figure>
-          <div class="category-tile-body">
+        <article class="cat-card">
+          <img src="https://images.unsplash.com/photo-1582582494705-f8ce0b0c24f0?auto=format&fit=crop&w=500&q=80" alt="Wood carvings">
+          <div class="cat-card-body">
             <h3>Wood Carvings</h3>
-            <p>Sheesham Jali, Teak &amp; Sandalwood</p>
-            <a href="#showcase" class="category-link">Explore Woodwork &rarr;</a>
+            <p>Rosewood &amp; Teak Jali</p>
           </div>
         </article>
 
-        <!-- 4. Metal Craft -->
-        <article class="category-tile">
-          <figure>
-            <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=500&q=80" alt="Dhokra lost-wax brass cast statue" width="250" height="200">
-          </figure>
-          <div class="category-tile-body">
+        <article class="cat-card">
+          <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=500&q=80" alt="Metal craft">
+          <div class="cat-card-body">
             <h3>Metal Craft</h3>
-            <p>Dhokra Lost-Wax &amp; Brass Repoussé</p>
-            <a href="#showcase" class="category-link">Explore Metal &rarr;</a>
+            <p>Dhokra Lost-Wax &amp; Brass</p>
           </div>
         </article>
 
-        <!-- 5. Leather Goods -->
-        <article class="category-tile">
-          <figure>
-            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=80" alt="Vegetable-tanned handmade leather crafts" width="250" height="200">
-          </figure>
-          <div class="category-tile-body">
+        <article class="cat-card">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=80" alt="Leather goods">
+          <div class="cat-card-body">
             <h3>Leather Goods</h3>
-            <p>Kolhapuri Braided &amp; Hand-tooled Hides</p>
-            <a href="#showcase" class="category-link">Explore Leather &rarr;</a>
+            <p>Kolhapuri Cured Hides</p>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Pillar 2: Artisan Craft Detail Cards (Pure CSS Grid - 100% Syllabus Compliant) -->
+    <!-- Pillar 2: Craft Detail Cards & Direct Buy -->
     <section id="showcase">
-      <h2>Artisan Craft Detail Showcase</h2>
-      <p class="section-subtitle">Handmade &amp; Heartfelt &mdash; Certified GI Tags &amp; Direct Fair-Price Purchase</p>
+      <h2>Artisan Craft Showcase</h2>
+      <p class="sub-title">Traditional Techniques, Origin History &amp; GI Tag Authenticity</p>
 
-      <div class="craft-showcase-grid">
-
-        <!-- Craft 1: Pashmina Shawl -->
-        <article class="showcase-card" data-category="textiles">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Kashmir Handloom Pashmina Silk Shawl" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-46</span>
+      <div class="craft-grid">
+        <!-- 1. Handloom -->
+        <article class="craft-card">
+          <div class="craft-thumb">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Kashmir Pashmina Shawl">
+            <span class="gi-tag">GI Tag #GI-46</span>
           </div>
-          <div class="card-info">
+          <div class="craft-content">
             <h3>Kashmir Pashmina Shawl</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Hand-spun Changthangi fleece on wooden loom (<em>Yender</em>)</li>
-              <li><strong>Origin History:</strong> 15th-century royal patronage under Sultan Zain-ul-Abidin</li>
-              <li><strong>Authenticity:</strong> 12–14 micron fiber; passes smoothly through a finger ring</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;6,500</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
+            <div class="craft-meta">
+              <p><strong>Technique:</strong> Hand-spun Changthangi fleece on wooden loom (<em>Yender</em>).</p>
+              <p><strong>Origin History:</strong> 15th-century royal patronage under Sultan Zain-ul-Abidin.</p>
+              <p><strong>Authenticity:</strong> Ultra-fine 12–14 micron fiber; passes through a small ring.</p>
+            </div>
+            <div class="price-row">
+              <span class="price-val">&#8377;6,500</span>
+              <small style="color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</small>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Kashmir%20Pashmina%20Shawl%20(GI-46)%20at%20fair%20artisan%20rate%20of%20Rs.6500." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
+              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20the%20Kashmir%20Pashmina%20Shawl%20(GI-46)%20at%20fair%20price%20Rs.6500" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
-        <!-- Craft 2: Jaipur Blue Pottery -->
-        <article class="showcase-card" data-category="pottery">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=600&q=80" alt="Jaipur Handcrafted Blue Glazed Ceramic Pottery" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-29</span>
+        <!-- 2. Ceramic -->
+        <article class="craft-card">
+          <div class="craft-thumb">
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=600&q=80" alt="Jaipur Blue Glazed Pottery">
+            <span class="gi-tag">GI Tag #GI-29</span>
           </div>
-          <div class="card-info">
-            <h3>Jaipur Blue Glazed Pottery</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Clay-free formula: quartz powder, glass frit &amp; natural oxides</li>
-              <li><strong>Origin History:</strong> Persian craftsmanship introduced by Sawai Ram Singh II</li>
-              <li><strong>Authenticity:</strong> Semi-translucent luster; crisp ringing sound when tapped</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;850</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
+          <div class="craft-content">
+            <h3>Jaipur Blue Pottery</h3>
+            <div class="craft-meta">
+              <p><strong>Technique:</strong> Clay-free formula using ground quartz, glass frit and natural oxides.</p>
+              <p><strong>Origin History:</strong> Turko-Persian craft introduced to Jaipur by Sawai Ram Singh II.</p>
+              <p><strong>Authenticity:</strong> Semi-translucent luster; crisp ringing sound when gently tapped.</p>
+            </div>
+            <div class="price-row">
+              <span class="price-val">&#8377;850</span>
+              <small style="color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</small>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Jaipur%20Blue%20Glazed%20Pottery%20(GI-29)%20at%20fair%20artisan%20rate%20of%20Rs.850." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
+              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Jaipur%20Blue%20Pottery%20(GI-29)%20at%20fair%20price%20Rs.850" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
-        <!-- Craft 3: Saharanpur Wood Box -->
-        <article class="showcase-card" data-category="wood">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1582582494705-f8ce0b0c24f0?auto=format&fit=crop&w=600&q=80" alt="Saharanpur Hand-Carved Sheesham Wood Artifact" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-499</span>
+        <!-- 3. Wood -->
+        <article class="craft-card">
+          <div class="craft-thumb">
+            <img src="https://images.unsplash.com/photo-1582582494705-f8ce0b0c24f0?auto=format&fit=crop&w=600&q=80" alt="Saharanpur Carved Wood Box">
+            <span class="gi-tag">GI Tag #GI-499</span>
           </div>
-          <div class="card-info">
+          <div class="craft-content">
             <h3>Saharanpur Carved Wood Box</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Hand chisel <em>jali</em> openwork in seasoned Sheesham rosewood</li>
-              <li><strong>Origin History:</strong> 400-year lineage of Mughal architectural woodcarvers</li>
-              <li><strong>Authenticity:</strong> Natural grain and beeswax finish (zero synthetic veneer)</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;650</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
+            <div class="craft-meta">
+              <p><strong>Technique:</strong> Hand-chiseled openwork <em>jali</em> in seasoned Sheesham rosewood.</p>
+              <p><strong>Origin History:</strong> 400-year lineage of Mughal court architectural woodcarvers.</p>
+              <p><strong>Authenticity:</strong> Tactile natural grain and beeswax finish (zero synthetic veneer).</p>
+            </div>
+            <div class="price-row">
+              <span class="price-val">&#8377;650</span>
+              <small style="color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</small>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Saharanpur%20Carved%20Wood%20Box%20(GI-499)%20at%20fair%20artisan%20rate%20of%20Rs.650." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
+              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Saharanpur%20Wood%20Box%20(GI-499)%20at%20fair%20price%20Rs.650" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
-        <!-- Craft 4: Dhokra Lost-Wax Bell Metal -->
-        <article class="showcase-card" data-category="metal">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=600&q=80" alt="Bastar Dhokra Lost-Wax Brass Tribal Metal Figurine" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-83</span>
+        <!-- 4. Metal -->
+        <article class="craft-card">
+          <div class="craft-thumb">
+            <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=600&q=80" alt="Bastar Dhokra Lost-Wax Bell Metal">
+            <span class="gi-tag">GI Tag #GI-83</span>
           </div>
-          <div class="card-info">
+          <div class="craft-content">
             <h3>Dhokra Lost-Wax Bell Metal</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Non-ferrous lost-wax (<em>cire-perdue</em>) casting with beeswax threads</li>
-              <li><strong>Origin History:</strong> 4,000-year tribal metallurgy tracing back to Mohenjo-daro</li>
-              <li><strong>Authenticity:</strong> Unique one-off casting; clay mold broken upon retrieval</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;1,450</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
+            <div class="craft-meta">
+              <p><strong>Technique:</strong> Non-ferrous lost-wax (<em>cire-perdue</em>) casting with beeswax threads.</p>
+              <p><strong>Origin History:</strong> 4,000-year tribal metallurgy lineage tracing to Mohenjo-daro.</p>
+              <p><strong>Authenticity:</strong> Unique one-off casting; clay mold is broken upon extraction.</p>
+            </div>
+            <div class="price-row">
+              <span class="price-val">&#8377;1,450</span>
+              <small style="color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</small>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Dhokra%20Lost-Wax%20Bell%20Metal%20(GI-83)%20at%20fair%20artisan%20rate%20of%20Rs.1450." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
+              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Dhokra%20Bell%20Metal%20(GI-83)%20at%20fair%20price%20Rs.1450" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
-        <!-- Craft 5: Kolhapuri Handcrafted Leather -->
-        <article class="showcase-card" data-category="leather">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" alt="Kolhapuri Vegetable-Tanned Handmade Leather Footwear" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-625</span>
+        <!-- 5. Leather -->
+        <article class="craft-card">
+          <div class="craft-thumb">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" alt="Kolhapuri Leather Chappals">
+            <span class="gi-tag">GI Tag #GI-625</span>
           </div>
-          <div class="card-info">
+          <div class="craft-content">
             <h3>Kolhapuri Leather Chappals</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Vegetable tanning with babool bark, hand-braided leather cords</li>
-              <li><strong>Origin History:</strong> 13th-century heritage patronized by Chhatrapati Shahu Maharaj</li>
-              <li><strong>Authenticity:</strong> Zero synthetic glue or nails; distinct natural herbal scent</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;1,200</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
+            <div class="craft-meta">
+              <p><strong>Technique:</strong> Vegetable tanning with babool bark and hand-braided cord stitching.</p>
+              <p><strong>Origin History:</strong> 13th-century heritage patronized by Chhatrapati Shahu Maharaj.</p>
+              <p><strong>Authenticity:</strong> Assembled without nails or chemical glue; earthy herbal fragrance.</p>
+            </div>
+            <div class="price-row">
+              <span class="price-val">&#8377;1,200</span>
+              <small style="color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</small>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Kolhapuri%20Leather%20Chappals%20(GI-625)%20at%20fair%20artisan%20rate%20of%20Rs.1200." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
+              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Kolhapuri%20Leather%20Chappals%20(GI-625)%20at%20fair%20price%20Rs.1200" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
-
-        <!-- Craft 6: Varanasi Brocade Zardozi Silk -->
-        <article class="showcase-card" data-category="textiles">
-          <div class="card-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=600&q=80" alt="Varanasi Pure Silk Handwoven Brocade Zari" width="300" height="250">
-            <span class="badge-gi">GI Tag #GI-312</span>
-          </div>
-          <div class="card-info">
-            <h3>Varanasi Zari Brocade Silk</h3>
-            <ul class="craft-spec-list">
-              <li><strong>Technique:</strong> Supplementary zari weft brocade on traditional pit handlooms</li>
-              <li><strong>Origin History:</strong> Rigvedic and Mughal lineage across Varanasi weaver ghats</li>
-              <li><strong>Authenticity:</strong> Genuine metallic zari threads with certified Handloom Mark</li>
-            </ul>
-            <div class="card-price-bar">
-              <div>
-                <span class="price-value">&#8377;4,200</span>
-                <span class="price-sub">Fixed Fair Price</span>
-              </div>
-              <span style="font-size: 0.8rem; color: #2e6648; font-weight: 600;">&#10003; Direct Artisan</span>
-            </div>
-            <div class="card-actions">
-              <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20would%20like%20to%20buy%20the%20Varanasi%20Zari%20Brocade%20Silk%20(GI-312)%20at%20fair%20artisan%20rate%20of%20Rs.4200." 
-                 class="btn-buy" 
-                 target="_blank" 
-                 rel="noopener noreferrer">
-                Buy Direct &rarr;
-              </a>
-              <a href="#prices" class="btn-price-check">Price Guide</a>
-            </div>
-          </div>
-        </article>
-
       </div>
     </section>
 
     <!-- Pillar 3: Workshops & Government Emporiums -->
     <section id="workshops">
       <h2>Workshops &amp; Government Emporiums</h2>
-      <p class="section-subtitle">Verified Street Addresses &bull; Fixed Fair-Price Guarantees</p>
+      <p class="sub-title">Verified Physical Addresses &bull; Fixed Fair-Price Guarantees</p>
 
-      <div class="directory-grid">
-        <!-- 1. Artisan Workshop -->
+      <div class="dir-grid">
         <article class="dir-card">
-          <span class="dir-type-pill">Artisan Guild Studio</span>
+          <span class="dir-pill">Artisan Guild Workshop</span>
           <h3>Bunkar Sahkari Handloom Guild</h3>
-          <p style="font-size: 0.88rem; color: #5a4b45;">Direct-from-weaver community workshop.</p>
           <address>
-            Plot 14, Madanpura Road, Near Weaver's Memorial Gate,<br>
+            Plot 14, Madanpura Road, Near Weaver's Memorial,<br>
             Varanasi, Uttar Pradesh &ndash; 221001.<br>
             Phone: +91 542 245 8891 &bull; Hours: 9 AM &ndash; 6 PM
           </address>
-          <div class="cert-tag">
-            &#10003; Fair-Price Certified #WVR-UP-2024 (85% paid directly to weaver)
-          </div>
+          <p class="fair-cert">&#10003; Fair-Price Certified #WVR-UP-2024 (85% paid directly to weaver)</p>
         </article>
 
-        <!-- 2. Artisan Studio -->
         <article class="dir-card">
-          <span class="dir-type-pill">Master Pottery Studio</span>
-          <h3>Kripal Kumbh Pottery Studio</h3>
-          <p style="font-size: 0.88rem; color: #5a4b45;">Master Potter Kripal Singh Heritage Trust.</p>
-          <address>
-            B-18, Shiv Marg, Bani Park, Behind Collectorate,<br>
-            Jaipur, Rajasthan &ndash; 302016.<br>
-            Phone: +91 141 220 1127 &bull; Hours: 10 AM &ndash; 5:30 PM
-          </address>
-          <div class="cert-tag">
-            &#10003; Craft Council Certified #RJ-CER-440 (Fixed cost transparency)
-          </div>
-        </article>
-
-        <!-- 3. Government Emporium -->
-        <article class="dir-card">
-          <span class="dir-type-pill gov">Government Emporium</span>
+          <span class="dir-pill gov">Government Emporium</span>
           <h3>Central Cottage Industries Emporium</h3>
-          <p style="font-size: 0.88rem; color: #5a4b45;">Ministry of Textiles, Government of India.</p>
           <address>
             Jawahar Vyapar Bhawan, Janpath, Opp. National Museum,<br>
             New Delhi &ndash; 110001.<br>
             Phone: +91 11 2332 0439 &bull; Open All 7 Days (10 AM &ndash; 7 PM)
           </address>
-          <div class="cert-tag">
-            &#10003; CPSE Fixed-Rate Guarantee &bull; 100% Tax Invoice &amp; GI Tagged
-          </div>
-        </article>
-
-        <!-- 4. Government Emporium -->
-        <article class="dir-card">
-          <span class="dir-type-pill gov">Government Emporium</span>
-          <h3>TRIFED Tribes India Flagship Outlet</h3>
-          <p style="font-size: 0.88rem; color: #5a4b45;">Ministry of Tribal Affairs, Govt. of India.</p>
-          <address>
-            9, Mahadev Road, Near India Gate Circle, Cultural Pavilion,<br>
-            New Delhi &ndash; 110001.<br>
-            Phone: +91 11 2338 2265 &bull; Mon &ndash; Sat (10:30 AM &ndash; 6:30 PM)
-          </address>
-          <div class="cert-tag">
-            &#10003; Mandate #TRIFED-MIN-IND &bull; Direct Forest Artisan Support
-          </div>
+          <p class="fair-cert">&#10003; Central PSU Fixed-Rate Guarantee &bull; 100% Tax Invoice &amp; GI Tagged</p>
         </article>
       </div>
     </section>
 
-    <!-- Pillar 4: Souvenir Fair Price Guide Table -->
+    <!-- Pillar 4: Fair Price Benchmark Table -->
     <section id="prices">
       <h2>Souvenir Fair Price Benchmark Guide</h2>
-      <p class="section-subtitle">Preventing Tourist Overcharging Across Signature Craft Disciplines</p>
+      <p class="sub-title">Preventing Tourist Overcharging Across Signature Craft Disciplines</p>
 
-      <div class="table-card">
+      <div class="table-wrap">
         <table>
           <caption>Official Tourist Fair-Price Benchmark Table (2026 Reference)</caption>
           <thead>
             <tr>
-              <th scope="col">Craft Category</th>
-              <th scope="col">Souvenir Item</th>
-              <th scope="col">Artisan Base (₹)</th>
-              <th scope="col">Fair Retail Range (₹)</th>
-              <th scope="col">Tourist Red Flags (Overcharging)</th>
-              <th scope="col">Verification Seal</th>
+              <th>Craft Category</th>
+              <th>Typical Souvenir</th>
+              <th>Artisan Base (₹)</th>
+              <th>Fair Retail Range (₹)</th>
+              <th>Tourist Red Flags</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>Handloom Textiles</strong></td>
-              <td>Pure Pashmina Stole (2m)</td>
-              <td class="table-fair-rate">&#8377;4,500 &ndash; &#8377;8,000</td>
-              <td class="table-fair-rate">&#8377;6,500 &ndash; &#8377;12,000</td>
-              <td><span class="table-warning">Fake alert:</span> Items under &#8377;2,000 are synthetic viscose/polyester.</td>
-              <td>GI Tag: GI-46</td>
+              <td>Pashmina Shawl (2m)</td>
+              <td class="price-hi">&#8377;4,500 &ndash; &#8377;8,000</td>
+              <td class="price-hi">&#8377;6,500 &ndash; &#8377;12,000</td>
+              <td><span class="warn-txt">Fake alert:</span> Items under &#8377;2,000 are polyester/viscose.</td>
             </tr>
             <tr>
               <td><strong>Ceramic Pottery</strong></td>
-              <td>Jaipur Blue Pottery Wall Plate (10")</td>
-              <td class="table-fair-rate">&#8377;450 &ndash; &#8377;900</td>
-              <td class="table-fair-rate">&#8377;750 &ndash; &#8377;1,500</td>
-              <td>Printed factory decals sold as authentic hand-painting.</td>
-              <td>GI Tag: GI-29</td>
+              <td>Blue Pottery Wall Plate</td>
+              <td class="price-hi">&#8377;450 &ndash; &#8377;900</td>
+              <td class="price-hi">&#8377;750 &ndash; &#8377;1,500</td>
+              <td>Factory ceramic decals sold as handmade art.</td>
             </tr>
             <tr>
               <td><strong>Wood Carvings</strong></td>
-              <td>Carved Rosewood Coaster Set (6 pcs)</td>
-              <td class="table-fair-rate">&#8377;250 &ndash; &#8377;500</td>
-              <td class="table-fair-rate">&#8377;400 &ndash; &#8377;800</td>
-              <td>Pressed MDF board stained with artificial dark varnish.</td>
-              <td>Vriksh Certified</td>
+              <td>Carved Coaster Set (6 pcs)</td>
+              <td class="price-hi">&#8377;250 &ndash; &#8377;500</td>
+              <td class="price-hi">&#8377;400 &ndash; &#8377;800</td>
+              <td>Pressed MDF board stained with dark varnish.</td>
             </tr>
             <tr>
               <td><strong>Metal Craft</strong></td>
-              <td>Dhokra Tribal Lost-Wax Figurine (5")</td>
-              <td class="table-fair-rate">&#8377;600 &ndash; &#8377;1,200</td>
-              <td class="table-fair-rate">&#8377;950 &ndash; &#8377;1,900</td>
-              <td>Hollow zinc casts sold at genuine lost-wax brass rates.</td>
-              <td>TRIFED Certified</td>
+              <td>Dhokra Tribal Figurine (5")</td>
+              <td class="price-hi">&#8377;600 &ndash; &#8377;1,200</td>
+              <td class="price-hi">&#8377;950 &ndash; &#8377;1,900</td>
+              <td>Hollow zinc casts sold at lost-wax brass rates.</td>
             </tr>
             <tr>
               <td><strong>Leather Goods</strong></td>
-              <td>Authentic Kolhapuri Chappals (Pair)</td>
-              <td class="table-fair-rate">&#8377;650 &ndash; &#8377;1,300</td>
-              <td class="table-fair-rate">&#8377;900 &ndash; &#8377;2,100</td>
+              <td>Kolhapuri Chappals (Pair)</td>
+              <td class="price-hi">&#8377;650 &ndash; &#8377;1,300</td>
+              <td class="price-hi">&#8377;900 &ndash; &#8377;2,100</td>
               <td>Synthetic PU leather with cardboard sole layers.</td>
-              <td>GI Tag: GI-625</td>
             </tr>
           </tbody>
           <tfoot>
             <tr>
-              <td colspan="6">
-                <strong>Fair Price Rule:</strong> Legitimate tourist market prices should never exceed 25% above the fair retail range. When quoted 3x or 4x higher, ask for the artisan cooperative receipt or verify on WhatsApp.
+              <td colspan="5">
+                <strong>Benchmark Rule:</strong> Legitimate retail prices should not exceed 25% above the fair retail range. When quoted 3x or 4x higher, ask for the artisan co-op receipt or verify on WhatsApp.
               </td>
             </tr>
           </tfoot>
@@ -484,64 +323,55 @@
       </div>
     </section>
 
-    <!-- Compact Inquiry & Fair-Price Check Form -->
+    <!-- Quick Inquiry Form -->
     <section id="inquiry">
       <h2>Check a Seller Quote or Craft Authenticity</h2>
-      <p class="section-subtitle">Connect with our student research desk before you purchase.</p>
+      <p class="sub-title">Connect with our student research desk before you purchase.</p>
 
-      <div class="inquiry-card">
+      <div class="form-box">
         <form action="#" method="post">
-          <fieldset>
-            <div class="form-row">
-              <div class="form-col">
-                <label for="user-name">Your Full Name:</label>
-                <input type="text" id="user-name" name="name" placeholder="Joshua Varkey" required>
-              </div>
-              <div class="form-col">
-                <label for="user-email">Email Address:</label>
-                <input type="email" id="user-email" name="email" placeholder="joshuavarkeybiju@gmail.com" required>
-              </div>
-            </div>
+          <div class="form-group">
+            <label for="name">Your Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Joshua Varkey" required>
+          </div>
 
-            <div class="form-row">
-              <div class="form-col">
-                <label for="craft-cat">Craft Category:</label>
-                <select id="craft-cat" name="category" required>
-                  <option value="" disabled selected>-- Select craft discipline --</option>
-                  <option value="textiles">Handloom Textiles</option>
-                  <option value="pottery">Ceramic Pottery</option>
-                  <option value="wood">Wood Carvings</option>
-                  <option value="metal">Metal Craft</option>
-                  <option value="leather">Leather Goods</option>
-                </select>
-              </div>
-              <div class="form-col">
-                <label for="quote-amount">Quoted Price (₹):</label>
-                <input type="number" id="quote-amount" name="quoted_price" placeholder="e.g. 2500" min="50" max="500000">
-              </div>
-            </div>
+          <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="joshuavarkeybiju@gmail.com" required>
+          </div>
 
-            <div style="margin-bottom: 16px;">
-              <label for="query-msg">Item Description / Seller Location:</label>
-              <textarea id="query-msg" name="message" rows="3" placeholder="Describe the item, market location, or paste questions..."></textarea>
-            </div>
+          <div class="form-group">
+            <label for="category">Craft Category:</label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>-- Select craft discipline --</option>
+              <option value="textiles">Handloom Textiles</option>
+              <option value="pottery">Ceramic Pottery</option>
+              <option value="wood">Wood Carvings</option>
+              <option value="metal">Metal Craft</option>
+              <option value="leather">Leather Goods</option>
+            </select>
+          </div>
 
-            <button type="submit" class="btn-submit">Submit Verification Request</button>
-          </fieldset>
+          <div class="form-group">
+            <label for="price">Quoted Price by Seller (₹):</label>
+            <input type="number" id="price" name="price" placeholder="e.g. 2500" min="50">
+          </div>
+
+          <div class="form-group">
+            <label for="msg">Message / Seller Location:</label>
+            <textarea id="msg" name="message" rows="3" placeholder="Describe the item or market shop..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Verification Request</button>
         </form>
       </div>
     </section>
 
   </main>
 
-  <!-- ==================== FIXED POSITION WHATSAPP BUTTON ==================== -->
-  <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20have%20an%20inquiry%20regarding%20the%20Handicraft%20Artisan%20Guide" 
-     class="whatsapp-float" 
-     target="_blank" 
-     rel="noopener noreferrer" 
-     aria-label="Connect with Project Leader Joshua on WhatsApp">
-    <!-- Clean SVG WhatsApp Emblem -->
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20have%20an%20inquiry%20regarding%20the%20Handicraft%20Artisan%20Guide" class="whatsapp-btn" target="_blank" aria-label="WhatsApp Project Lead">
+    <svg viewBox="0 0 24 24">
       <path d="M12.031 2C6.496 2 2 6.5 2 12.043c0 1.77.464 3.498 1.346 5.029L2 22l5.077-1.328a10.015 10.015 0 0 0 4.954 1.372h.005c5.532 0 10.028-4.5 10.028-10.044 0-2.684-1.045-5.207-2.943-7.106C17.225 3.045 14.71 2 12.031 2zm0 18.366h-.004a8.314 8.314 0 0 1-4.237-1.164l-.304-.18-3.149.824.84-3.07-.198-.315a8.334 8.334 0 0 1-1.28-4.418c0-4.606 3.743-8.354 8.337-8.354 2.228 0 4.324.869 5.9 2.447a8.303 8.303 0 0 1 2.441 5.908c0 4.607-3.746 8.354-8.346 8.354zm4.567-6.236c-.25-.125-1.482-.73-1.712-.813-.23-.084-.397-.125-.564.125-.167.25-.647.813-.793.98-.146.166-.292.187-.542.062-.25-.125-1.054-.388-2.008-1.238-.742-.662-1.243-1.48-1.389-1.73-.146-.25-.016-.385.11-.51.112-.112.25-.291.375-.437.125-.146.167-.25.25-.417.083-.167.042-.313-.021-.438-.063-.125-.563-1.355-.772-1.855-.203-.487-.41-.42-.564-.428l-.48-.008c-.167 0-.438.063-.667.313-.23.25-.876.855-.876 2.085s.897 2.418 1.022 2.585c.125.167 1.765 2.695 4.275 3.779.598.258 1.065.412 1.43.528.6.19 1.147.163 1.579.099.482-.072 1.482-.605 1.691-1.189.208-.584.208-1.084.146-1.189-.063-.105-.23-.167-.48-.292z"/>
     </svg>
     <span>Chat with Project Lead</span>
@@ -549,20 +379,14 @@
 
   <!-- Footer -->
   <footer>
-    <div class="container" style="padding-bottom: 0;">
-      <h4>Local Souvenir &amp; Handmade Handicraft Artisan Market Guide</h4>
-      <p>An academic frontend project developed for <strong>CSE326: Internet Programming</strong>.</p>
-      
-      <address>
-        School of Computer Science &amp; Engineering<br>
-        Course Code: CSE326 &bull; Assignment Component: Interactive Handicraft Market Guide<br>
-        Project Lead: <a href="mailto:joshuavarkeybiju@gmail.com" style="color: #e5b382;">joshuavarkeybiju@gmail.com</a> &bull; WhatsApp: +91 7012767546
-      </address>
-
-      <small>
-        &copy; 2026 Vazha Byte. All rights reserved. &bull; CSE326
-      </small>
-    </div>
+    <h4>Local Souvenir &amp; Handmade Handicraft Artisan Market Guide</h4>
+    <p>An academic frontend project developed for <strong>CSE326: Internet Programming</strong>.</p>
+    <address>
+      School of Computer Science &amp; Engineering<br>
+      Course Code: CSE326 &bull; Assignment: Interactive Handicraft Market Guide<br>
+      Project Lead: <a href="mailto:joshuavarkeybiju@gmail.com" style="color: #e5b382;">joshuavarkeybiju@gmail.com</a> &bull; WhatsApp: +91 7012767546
+    </address>
+    <small>&copy; 2026 Vazha Byte. All rights reserved. &bull; CSE326</small>
   </footer>
 
 </body>
