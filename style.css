@@ -199,14 +199,65 @@ section {
   color: #6e5e57;
 }
 
-/* 5. Craft Showcase Cards & Direct Buy (Pillar 2) */
-.craft-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+/* 5. Craft Showcase Slider & Direct Buy (Pillar 2) */
+.showcase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.slider-arrows {
+  display: flex;
+  gap: 10px;
+}
+
+.arrow-btn {
+  background: #6b1426;
+  color: #ffffff;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 2px 6px rgba(107, 20, 38, 0.2);
+}
+
+.arrow-btn:hover {
+  background: #8c1e34;
+  transform: scale(1.08);
+}
+
+.craft-slider {
+  display: flex;
   gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: #6b1426 #f0e6e0;
+}
+
+.craft-slider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.craft-slider::-webkit-scrollbar-thumb {
+  background: #6b1426;
+  border-radius: 10px;
 }
 
 .craft-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
   background: #ffffff;
   border: 1px solid #ebdcd5;
   border-radius: 4px;

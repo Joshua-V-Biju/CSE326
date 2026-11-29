@@ -102,10 +102,18 @@
 
     <!-- Pillar 2: Craft Detail Cards & Direct Buy -->
     <section id="showcase">
-      <h2>Artisan Craft Showcase</h2>
-      <p class="sub-title">Traditional Techniques, Origin History &amp; GI Tag Authenticity</p>
+      <div class="showcase-header">
+        <div>
+          <h2>Artisan Craft Showcase</h2>
+          <p class="sub-title" style="margin-bottom: 0;">Traditional Techniques, Origin History &amp; GI Tag Authenticity</p>
+        </div>
+        <div class="slider-arrows">
+          <button type="button" class="arrow-btn" id="slide-prev" title="Previous craft" aria-label="Slide Left">&#10094;</button>
+          <button type="button" class="arrow-btn" id="slide-next" title="Next craft" aria-label="Slide Right">&#10095;</button>
+        </div>
+      </div>
 
-      <div class="craft-grid">
+      <div class="craft-slider" id="craft-slider">
         <!-- 1. Handloom -->
         <article class="craft-card">
           <div class="craft-thumb">
@@ -389,5 +397,15 @@
     <small>&copy; 2026 Vazha Byte. All rights reserved. &bull; CSE326</small>
   </footer>
 
+  <!-- Minimal Vanilla JavaScript for Slider Controls (CSE326 DOM Events) -->
+  <script>
+    const slider = document.getElementById('craft-slider');
+    document.getElementById('slide-prev').onclick = function() {
+      slider.scrollBy({ left: -300, behavior: 'smooth' });
+    };
+    document.getElementById('slide-next').onclick = function() {
+      slider.scrollBy({ left: 300, behavior: 'smooth' });
+    };
+  </script>
 </body>
 </html>
