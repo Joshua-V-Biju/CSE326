@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Heritage Maroon Base Circle -->
+  <circle cx="50" cy="50" r="48" fill="#6b1426" />
+  
+  <!-- Ochre Gold Outer Ring -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#e5b382" stroke-width="3" />
+  <circle cx="50" cy="50" r="36" fill="none" stroke="#e5b382" stroke-width="1.5" stroke-dasharray="3,3" />
+
+  <!-- Center GI Artisan Emblem -->
+  <text x="50" y="62" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">GI</text>
+</svg>
