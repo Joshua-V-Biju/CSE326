@@ -265,14 +265,124 @@
       display: inline-block;
     }
 
-    /* 8. Pillar 2: Artisan Craft Detail Showcase (ArtisanSoul Cards) */
-    .craft-showcase-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    /* Continuous Moving Ticker Ribbon (CSS @keyframes animation - Unit 3) */
+    .moving-ticker-wrap {
+      overflow: hidden;
+      background-color: #f7ece6;
+      border-top: 1px solid #eddcd4;
+      border-bottom: 1px solid #eddcd4;
+      white-space: nowrap;
+      padding: 10px 0;
+      margin: 15px auto 35px auto;
+      max-width: 1200px;
+    }
+
+    .moving-ticker-content {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marqueeScroll 25s linear infinite;
+    }
+
+    .moving-ticker-content:hover {
+      animation-play-state: paused;
+    }
+
+    .moving-ticker-content span {
+      display: inline-block;
+      margin: 0 18px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #6b1426;
+      letter-spacing: 0.4px;
+    }
+
+    @keyframes marqueeScroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* 8. Pillar 2: Artisan Craft Detail Showcase (Movable Interactive Carousel) */
+    .carousel-header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 0 4px;
+    }
+
+    .carousel-hint {
+      font-size: 0.88rem;
+      color: #7a6861;
+      font-style: italic;
+    }
+
+    .carousel-nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .carousel-arrow {
+      background-color: #6b1426;
+      color: #ffffff;
+      border: 1px solid #6b1426;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.25rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 3px 8px rgba(107, 20, 38, 0.2);
+    }
+
+    .carousel-arrow:hover {
+      background-color: #8c1e34;
+      transform: scale(1.08);
+      box-shadow: 0 5px 14px rgba(107, 20, 38, 0.3);
+    }
+
+    .carousel-arrow:active {
+      transform: scale(0.95);
+    }
+
+    .craft-slider-track {
+      display: flex;
       gap: 22px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 6px 4px 20px 4px;
+      scrollbar-width: thin;
+      scrollbar-color: #6b1426 #f0e6e0;
+    }
+
+    .craft-slider-track::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .craft-slider-track::-webkit-scrollbar-thumb {
+      background: #6b1426;
+      border-radius: 10px;
+    }
+
+    .craft-slider-track::-webkit-scrollbar-track {
+      background: #f0e6e0;
+      border-radius: 10px;
     }
 
     .showcase-card {
+      flex: 0 0 310px;
+      scroll-snap-align: start;
       background-color: #ffffff;
       border: 1px solid #ebdcd5;
       border-radius: 4px;
@@ -741,6 +851,24 @@
     </div>
   </div>
 
+  <!-- Moving Ticker Ribbon (CSS @keyframes animation) -->
+  <div class="moving-ticker-wrap" aria-hidden="true">
+    <div class="moving-ticker-content">
+      <span>&#10022; Authentic Kashmir Pashmina (GI-46)</span>
+      <span>&#10022; Jaipur Blue Glazed Pottery (GI-29)</span>
+      <span>&#10022; Saharanpur Rosewood Carvings (GI-499)</span>
+      <span>&#10022; Bastar Tribal Lost-Wax Brass (GI-83)</span>
+      <span>&#10022; Kolhapuri Handcrafted Leather (GI-625)</span>
+      <span>&#10022; 100% Direct Artisan Fair-Price Guarantee</span>
+      <span>&#10022; Authentic Kashmir Pashmina (GI-46)</span>
+      <span>&#10022; Jaipur Blue Glazed Pottery (GI-29)</span>
+      <span>&#10022; Saharanpur Rosewood Carvings (GI-499)</span>
+      <span>&#10022; Bastar Tribal Lost-Wax Brass (GI-83)</span>
+      <span>&#10022; Kolhapuri Handcrafted Leather (GI-625)</span>
+      <span>&#10022; 100% Direct Artisan Fair-Price Guarantee</span>
+    </div>
+  </div>
+
   <main class="container">
 
     <!-- Pillar 1: Categories Photo Grid -->
@@ -811,14 +939,24 @@
       </div>
     </section>
 
-    <!-- Pillar 2: Artisan Craft Detail Cards (New Arrivals / Visual Showcase) -->
+    <!-- Pillar 2: Artisan Craft Detail Cards (Movable Interactive Carousel) -->
     <section id="showcase">
       <h2>Artisan Craft Detail Showcase</h2>
       <p class="section-subtitle">Handmade &amp; Heartfelt &mdash; Certified GI Tags &amp; Traditional Techniques</p>
 
-      <div class="craft-showcase-grid">
+      <!-- Movable Carousel Navigation Controls -->
+      <div class="carousel-header-bar">
+        <span class="carousel-hint">&larr; Slide or click arrows to explore certified artisan crafts &rarr;</span>
+        <div class="carousel-nav-controls">
+          <button type="button" class="carousel-arrow" id="slide-prev" title="Previous craft" aria-label="Slide left">&#10094;</button>
+          <button type="button" class="carousel-arrow" id="slide-next" title="Next craft" aria-label="Slide right">&#10095;</button>
+        </div>
+      </div>
 
-        <!-- Craft 1 -->
+      <!-- Scrollable Track with Interactive Arrow Buttons -->
+      <div class="craft-slider-track" id="craft-slider">
+
+        <!-- Craft 1: Pashmina Shawl -->
         <article class="showcase-card">
           <div class="card-photo-wrap">
             <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80" alt="Kashmir Pashmina Stole" width="300" height="250">
@@ -841,7 +979,7 @@
           </div>
         </article>
 
-        <!-- Craft 2 -->
+        <!-- Craft 2: Jaipur Blue Pottery -->
         <article class="showcase-card">
           <div class="card-photo-wrap">
             <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=80" alt="Jaipur Blue Glazed Plate" width="300" height="250">
@@ -864,7 +1002,7 @@
           </div>
         </article>
 
-        <!-- Craft 3 -->
+        <!-- Craft 3: Saharanpur Wood Box -->
         <article class="showcase-card">
           <div class="card-photo-wrap">
             <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Saharanpur Carved Sheesham Wood Box" width="300" height="250">
@@ -887,7 +1025,7 @@
           </div>
         </article>
 
-        <!-- Craft 4 -->
+        <!-- Craft 4: Dhokra Lost-Wax Bell Metal -->
         <article class="showcase-card">
           <div class="card-photo-wrap">
             <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="Bastar Dhokra Lost-Wax Bell Metal Figurine" width="300" height="250">
@@ -903,6 +1041,52 @@
             <div class="card-price-bar">
               <div>
                 <span class="price-value">&#8377;1,450</span>
+                <span class="price-sub">Fair Retail Benchmark</span>
+              </div>
+              <a href="#prices" class="btn-verify">View Benchmark</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Craft 5: Kolhapuri Handcrafted Leather -->
+        <article class="showcase-card">
+          <div class="card-photo-wrap">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Kolhapuri vegetable tanned leather chappal" width="300" height="250">
+            <span class="badge-gi">GI Tag #GI-625</span>
+          </div>
+          <div class="card-info">
+            <h3>Kolhapuri Leather Chappals</h3>
+            <ul class="craft-spec-list">
+              <li><strong>Technique:</strong> Vegetable tanning with babool bark, hand-braided leather cords</li>
+              <li><strong>Origin History:</strong> 13th-century heritage patronized by Chhatrapati Shahu Maharaj</li>
+              <li><strong>Authenticity:</strong> Zero synthetic glue or nails; distinct natural herbal scent</li>
+            </ul>
+            <div class="card-price-bar">
+              <div>
+                <span class="price-value">&#8377;1,200</span>
+                <span class="price-sub">Fair Retail Benchmark</span>
+              </div>
+              <a href="#prices" class="btn-verify">View Benchmark</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Craft 6: Varanasi Brocade Zardozi Silk -->
+        <article class="showcase-card">
+          <div class="card-photo-wrap">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=80" alt="Varanasi pure silk brocade handloom weaving" width="300" height="250">
+            <span class="badge-gi">GI Tag #GI-312</span>
+          </div>
+          <div class="card-info">
+            <h3>Varanasi Zari Brocade Silk</h3>
+            <ul class="craft-spec-list">
+              <li><strong>Technique:</strong> Supplementary zari weft brocade on pit handlooms</li>
+              <li><strong>Origin History:</strong> Rigvedic and Mughal lineage across Varanasi weaver ghats</li>
+              <li><strong>Authenticity:</strong> Genuine gold/silver metallic thread with Handloom Mark</li>
+            </ul>
+            <div class="card-price-bar">
+              <div>
+                <span class="price-value">&#8377;4,200</span>
                 <span class="price-sub">Fair Retail Benchmark</span>
               </div>
               <a href="#prices" class="btn-verify">View Benchmark</a>
@@ -1133,5 +1317,20 @@
     </div>
   </footer>
 
+  <!-- Interactive Movable Craft Slider Controller -->
+  <script>
+    const slider = document.getElementById('craft-slider');
+    const btnPrev = document.getElementById('slide-prev');
+    const btnNext = document.getElementById('slide-next');
+
+    if (slider && btnPrev && btnNext) {
+      btnPrev.addEventListener('click', function () {
+        slider.scrollBy({ left: -330, behavior: 'smooth' });
+      });
+      btnNext.addEventListener('click', function () {
+        slider.scrollBy({ left: 330, behavior: 'smooth' });
+      });
+    }
+  </script>
 </body>
 </html>
