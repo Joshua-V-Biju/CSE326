@@ -269,37 +269,6 @@
     }
 
     /* 8. Pillar 2: Artisan Craft Detail Showcase (Pure CSS Grid - Unit 3) */
-    .filter-bar {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .filter-btn {
-      background-color: #ffffff;
-      color: #6b1426;
-      border: 1px solid #ebdcd5;
-      padding: 7px 18px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      border-radius: 50px;
-      cursor: pointer;
-      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .filter-btn:hover {
-      background-color: #f7ebe6;
-      border-color: #6b1426;
-    }
-
-    .filter-btn.active {
-      background-color: #6b1426;
-      color: #ffffff;
-      border-color: #6b1426;
-    }
-
     .craft-showcase-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -966,20 +935,10 @@
       </div>
     </section>
 
-    <!-- Pillar 2: Artisan Craft Detail Cards (Interactive CSS Grid & Filter) -->
+    <!-- Pillar 2: Artisan Craft Detail Cards (Pure CSS Grid - 100% Syllabus Compliant) -->
     <section id="showcase">
       <h2>Artisan Craft Detail Showcase</h2>
       <p class="section-subtitle">Handmade &amp; Heartfelt &mdash; Certified GI Tags &amp; Direct Fair-Price Purchase</p>
-
-      <!-- Category Filter Buttons (JavaScript DOM Manipulation) -->
-      <div class="filter-bar">
-        <button type="button" class="filter-btn active" data-filter="all">All Crafts</button>
-        <button type="button" class="filter-btn" data-filter="textiles">Handloom Textiles</button>
-        <button type="button" class="filter-btn" data-filter="pottery">Ceramic Pottery</button>
-        <button type="button" class="filter-btn" data-filter="wood">Wood Carvings</button>
-        <button type="button" class="filter-btn" data-filter="metal">Metal Craft</button>
-        <button type="button" class="filter-btn" data-filter="leather">Leather Goods</button>
-      </div>
 
       <div class="craft-showcase-grid">
 
@@ -1354,9 +1313,6 @@
               </div>
             </div>
 
-            <!-- Real-time Fair-Price Feedback Box (JavaScript Feature) -->
-            <div id="price-feedback" style="display:none; margin-bottom: 16px; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem;"></div>
-
             <div style="margin-bottom: 16px;">
               <label for="query-msg">Item Description / Seller Location:</label>
               <textarea id="query-msg" name="message" rows="3" placeholder="Describe the item, market location, or paste questions..."></textarea>
@@ -1400,88 +1356,6 @@
       </small>
     </div>
   </footer>
-
-  <!-- ==================== BASIC JAVASCRIPT FOR VIVA DEMONSTRATION ==================== -->
-  <script>
-    // -------------------------------------------------------------
-    // FEATURE 1: Interactive Category Filter for Craft Cards
-    // Concepts: DOM Selection (querySelectorAll), Event Listeners (click),
-    //           getAttribute, classList manipulation, and loop (forEach).
-    // -------------------------------------------------------------
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const craftCards = document.querySelectorAll('.showcase-card');
-
-    filterButtons.forEach(button => {
-      button.addEventListener('click', function () {
-        // Toggle the active button styling
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        this.classList.add('active');
-
-        const selectedCategory = this.getAttribute('data-filter');
-
-        // Show or hide cards based on selected craft category
-        craftCards.forEach(card => {
-          const cardCategory = card.getAttribute('data-category');
-          if (selectedCategory === 'all' || cardCategory === selectedCategory) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    // -------------------------------------------------------------
-    // FEATURE 2: Real-time Tourist Fair-Price Benchmark Evaluator
-    // Concepts: getElementById, input/change Event Listeners,
-    //           Key-Value Object mapping, Conditional Logic (if/else),
-    //           DOM innerHTML and inline style manipulation.
-    // -------------------------------------------------------------
-    const categorySelect = document.getElementById('craft-cat');
-    const priceInput = document.getElementById('quote-amount');
-    const feedbackBox = document.getElementById('price-feedback');
-
-    // Official benchmark reference limits (in INR ₹)
-    const benchmarkLimits = {
-      textiles: 12000,
-      pottery: 1500,
-      wood: 800,
-      metal: 1900,
-      leather: 2100
-    };
-
-    function evaluateFairPrice() {
-      const selected = categorySelect.value;
-      const price = parseFloat(priceInput.value);
-
-      // Reset box if fields are empty or invalid
-      if (!selected || isNaN(price) || price <= 0) {
-        feedbackBox.style.display = 'none';
-        return;
-      }
-
-      const limit = benchmarkLimits[selected];
-      feedbackBox.style.display = 'block';
-
-      // Compare quoted price against official fair-price ceiling
-      if (price <= limit) {
-        feedbackBox.style.backgroundColor = '#eaf5ea';
-        feedbackBox.style.color = '#1e5a22';
-        feedbackBox.style.border = '1px solid #8ac590';
-        feedbackBox.innerHTML = '<strong>&#10003; Fair Price:</strong> ₹' + price.toLocaleString() + ' is within the verified fair-market benchmark range.';
-      } else {
-        feedbackBox.style.backgroundColor = '#fdf2f2';
-        feedbackBox.style.color = '#9c1c1c';
-        feedbackBox.style.border = '1px solid #f0a8a8';
-        feedbackBox.innerHTML = '<strong>&#9888; Overcharging Warning:</strong> Quoted ₹' + price.toLocaleString() + ' exceeds the fair retail benchmark of ₹' + limit.toLocaleString() + '. Consider asking for an official artisan cooperative receipt!';
-      }
-    }
-
-    if (categorySelect && priceInput) {
-      categorySelect.addEventListener('change', evaluateFairPrice);
-      priceInput.addEventListener('input', evaluateFairPrice);
-    }
-  </script>
 
 </body>
 </html>
