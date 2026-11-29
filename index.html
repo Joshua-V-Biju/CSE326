@@ -208,15 +208,15 @@
     .category-card {
       background-color: #fdfbf7;
       border: 1px solid #e5d3c5;
-      border-top: 4px solid #9c411a;
       border-radius: 6px;
-      padding: 16px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      padding: 18px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .category-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 6px 14px rgba(92, 44, 22, 0.12);
+      transform: translateY(-3px);
+      border-color: #bda897;
+      box-shadow: 0 4px 12px rgba(92, 44, 22, 0.08);
     }
 
     .category-card h3 {
@@ -313,16 +313,16 @@
 
     .directory-card {
       background-color: #faf7f2;
-      border-left: 4px solid #2e6648; /* Forest Green Accent */
+      border: 1px solid #e0d0c1;
       border-radius: 6px;
       padding: 18px;
-      border-top: 1px solid #e0d0c1;
-      border-right: 1px solid #e0d0c1;
-      border-bottom: 1px solid #e0d0c1;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
-    .directory-card.emporium {
-      border-left-color: #9c411a; /* Terracotta Accent */
+    .directory-card:hover {
+      transform: translateY(-2px);
+      border-color: #bda897;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
 
     .directory-badge {
