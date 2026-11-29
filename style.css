@@ -1,0 +1,720 @@
+/* ==========================================================================
+   CSE326 Internet Programming - External Stylesheet
+   Project: Local Souvenir & Handmade Handicraft Artisan Market Guide
+   Group: Vazha Byte | Project Lead: Joshua Varkey Biju
+   ========================================================================== */
+
+/* 1. Global Reset & Box Model */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #2b2421;
+  background-color: #faf8f5;
+}
+
+/* 2. Elegant Serif Typography */
+h1, h2, h3, h4, .serif-font {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: normal;
+  color: #6b1426; /* Heritage Maroon */
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.85rem;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  color: #7a6861;
+  font-size: 1.05rem;
+  margin-bottom: 28px;
+}
+
+a {
+  color: #6b1426;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #942238;
+}
+
+/* 3. Top Banner & Header */
+.top-bar {
+  background-color: #4a0d1a;
+  color: #f7e8dc;
+  text-align: center;
+  padding: 7px 14px;
+  font-size: 0.82rem;
+  letter-spacing: 0.5px;
+}
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ebdcd5;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.6rem;
+  color: #6b1426;
+  letter-spacing: 0.5px;
+  font-weight: bold;
+}
+
+.brand-tag {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8c736a;
+  display: block;
+}
+
+/* 4. Sticky Navigation Bar */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8dad2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  gap: 20px;
+}
+
+nav ul li a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #4a3b32;
+  padding: 4px 6px;
+  transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+  color: #6b1426;
+}
+
+/* 5. Main Hero Banner */
+.hero-banner {
+  background: linear-gradient(135deg, #580e1c 0%, #7e172a 100%);
+  color: #ffffff;
+  margin: 20px auto;
+  max-width: 1200px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(74, 13, 26, 0.15);
+}
+
+.hero-img-col img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-center-col {
+  padding: 30px 24px;
+  text-align: center;
+}
+
+.hero-center-col h1 {
+  color: #ffffff;
+  font-size: 2.1rem;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+
+.hero-divider {
+  width: 140px;
+  height: 2px;
+  background-color: #e5b382;
+  margin: 14px auto;
+  border: none;
+}
+
+.btn-pill {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #6b1426;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  padding: 10px 28px;
+  border-radius: 50px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-pill:hover {
+  background-color: #fcefe6;
+  color: #500a16;
+  transform: scale(1.03);
+}
+
+/* 6. Layout Container & Sections */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 48px 16px;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+/* 7. Pillar 1: Categories Photo Grid */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.category-tile {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd5;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(107, 20, 38, 0.1);
+}
+
+.category-tile figure {
+  margin: 0;
+  position: relative;
+}
+
+.category-tile figure img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.category-tile-body {
+  padding: 14px 12px;
+}
+
+.category-tile h3 {
+  font-size: 1.12rem;
+  margin-bottom: 4px;
+}
+
+.category-tile p {
+  font-size: 0.85rem;
+  color: #6e5e57;
+  margin-bottom: 8px;
+}
+
+.category-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b1426;
+  display: inline-block;
+}
+
+/* 8. Pillar 2: Artisan Craft Detail Cards (Pure CSS Grid) */
+.craft-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.showcase-card {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd5;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.showcase-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(107, 20, 38, 0.12);
+}
+
+.card-photo-wrap {
+  position: relative;
+}
+
+.card-photo-wrap img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.badge-gi {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: #6b1426;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.card-info {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-info h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: #3b131b;
+}
+
+.craft-spec-list {
+  list-style: none;
+  font-size: 0.88rem;
+  color: #594842;
+  margin-bottom: 14px;
+  flex: 1;
+}
+
+.craft-spec-list li {
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.craft-spec-list strong {
+  color: #6b1426;
+}
+
+.card-price-bar {
+  border-top: 1px solid #f0e6e0;
+  padding-top: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.price-value {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #2e6648;
+}
+
+.price-sub {
+  font-size: 0.76rem;
+  color: #8c736a;
+  display: block;
+}
+
+/* Buy Direct & Action Buttons (Pure HTML/CSS - No Paywall) */
+.card-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-buy {
+  flex: 1;
+  text-align: center;
+  background-color: #6b1426;
+  color: #ffffff;
+  padding: 9px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-buy:hover {
+  background-color: #8c1e34;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-price-check {
+  text-align: center;
+  background-color: #faf3ef;
+  color: #6b1426;
+  border: 1px solid #eedfd7;
+  padding: 9px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-price-check:hover {
+  background-color: #f3e3da;
+}
+
+.btn-verify {
+  font-size: 0.82rem;
+  background-color: #6b1426;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 3px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-verify:hover {
+  background-color: #8e1f35;
+  color: #ffffff;
+}
+
+/* 9. Pillar 3: Workshops & Government Emporiums */
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.dir-card {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd5;
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dir-type-pill {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  background-color: #f7ebe6;
+  color: #6b1426;
+}
+
+.dir-type-pill.gov {
+  background-color: #eaf3ee;
+  color: #215e3b;
+}
+
+.dir-card h3 {
+  font-size: 1.18rem;
+  margin-bottom: 6px;
+}
+
+address {
+  font-style: normal;
+  font-size: 0.88rem;
+  color: #4a3e39;
+  background-color: #fcf9f7;
+  border: 1px solid #eedfd7;
+  padding: 10px 12px;
+  border-radius: 4px;
+  margin: 10px 0;
+  line-height: 1.45;
+}
+
+.cert-tag {
+  font-size: 0.84rem;
+  color: #2e6648;
+  font-weight: 600;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* 10. Pillar 4: Fair Price Benchmark Table */
+.table-card {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd5;
+  border-radius: 4px;
+  overflow-x: auto;
+  padding: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+caption {
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  color: #6b1426;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: bold;
+}
+
+table th {
+  background-color: #6b1426;
+  color: #ffffff;
+  padding: 10px 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #f0e6e0;
+  color: #3d312d;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #fdfaf8;
+}
+
+table tbody tr:hover {
+  background-color: #f8ebe6;
+}
+
+.table-fair-rate {
+  font-weight: bold;
+  color: #2e6648;
+  white-space: nowrap;
+}
+
+.table-warning {
+  color: #a8201a;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+table tfoot td {
+  background-color: #faf3ef;
+  font-size: 0.82rem;
+  color: #5c4a42;
+  padding: 10px 14px;
+}
+
+/* 11. Compact Quick Inquiry Form */
+.inquiry-card {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd5;
+  border-radius: 4px;
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.form-col {
+  flex: 1 1 240px;
+}
+
+label {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #4a3e39;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  border: 1px solid #ccb9af;
+  border-radius: 3px;
+  font-family: inherit;
+  background-color: #faf8f5;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #6b1426;
+  background-color: #ffffff;
+}
+
+.btn-submit {
+  background-color: #6b1426;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: #8c1e34;
+}
+
+/* 12. Fixed Position WhatsApp Float Button (Bottom Right) */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #25d366;
+  color: #ffffff;
+  padding: 10px 16px 10px 12px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebd5a;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.whatsapp-float svg {
+  width: 24px;
+  height: 24px;
+  fill: #ffffff;
+}
+
+/* 13. Semantic Footer */
+footer {
+  background-color: #3b0d16;
+  color: #f7e8dc;
+  padding: 32px 20px 24px 20px;
+  text-align: center;
+  border-top: 3px solid #6b1426;
+}
+
+footer h4 {
+  color: #f7e8dc;
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+footer p {
+  font-size: 0.88rem;
+  color: #d6b8ac;
+  margin-bottom: 8px;
+}
+
+footer address {
+  background: none;
+  border: none;
+  color: #f7e8dc;
+  font-size: 0.85rem;
+  padding: 0;
+  margin: 8px 0;
+}
+
+footer small {
+  display: block;
+  margin-top: 14px;
+  color: #a38174;
+  border-top: 1px solid #571723;
+  padding-top: 12px;
+  font-size: 0.8rem;
+}
+
+/* 14. Responsive Media Queries */
+@media (max-width: 820px) {
+  .hero-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-img-col {
+    display: none;
+  }
+
+  .hero-center-col {
+    padding: 36px 18px;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    gap: 12px;
+  }
+
+  .whatsapp-float span {
+    display: none; /* Icon-only on mobile screens */
+  }
+
+  .whatsapp-float {
+    padding: 12px;
+    border-radius: 50%;
+    bottom: 18px;
+    right: 18px;
+  }
+}
