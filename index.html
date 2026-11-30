@@ -55,73 +55,65 @@
     <!-- Pillar 1: Categories Directory -->
     <section id="categories">
       <h2>Handicraft Categories</h2>
-      <p class="sub-title">A Curated Selection of Traditional Disciplines &mdash; Click to View Detail Card</p>
+      <p class="sub-title">A Curated Selection of Traditional Disciplines &mdash; Click to View Details</p>
       
       <div class="cat-grid">
-        <article class="cat-card" onclick="openModal(0)" title="Click to view Kashmir Pashmina Detail Card">
+        <a href="#craft-pashmina" class="cat-card">
           <img src="images/cat-textiles.jpg" alt="Handloom textiles weaver at traditional loom">
           <div class="cat-card-body">
             <h3>Handloom Textiles</h3>
             <p>Pashmina, Chanderi &amp; Khadi</p>
-            <span class="cat-action">View Detail Card &rarr;</span>
+            <span class="cat-action">Explore Craft &darr;</span>
           </div>
-        </article>
+        </a>
 
-        <article class="cat-card" onclick="openModal(1)" title="Click to view Jaipur Blue Pottery Detail Card">
+        <a href="#craft-pottery" class="cat-card">
           <img src="images/cat-pottery.jpg" alt="Indian artisan shaping clay on potter's wheel">
           <div class="cat-card-body">
             <h3>Ceramic Pottery</h3>
             <p>Jaipur Blue &amp; Terracotta</p>
-            <span class="cat-action">View Detail Card &rarr;</span>
+            <span class="cat-action">Explore Craft &darr;</span>
           </div>
-        </article>
+        </a>
 
-        <article class="cat-card" onclick="openModal(2)" title="Click to view Saharanpur Wood Craft Detail Card">
+        <a href="#craft-wood" class="cat-card">
           <img src="images/cat-wood.jpg" alt="Traditional Indian relief wood carving panel">
           <div class="cat-card-body">
             <h3>Wood Carvings</h3>
             <p>Rosewood &amp; Teak Jali</p>
-            <span class="cat-action">View Detail Card &rarr;</span>
+            <span class="cat-action">Explore Craft &darr;</span>
           </div>
-        </article>
+        </a>
 
-        <article class="cat-card" onclick="openModal(3)" title="Click to view Bastar Dhokra Metal Detail Card">
+        <a href="#craft-metal" class="cat-card">
           <img src="images/cat-metal.jpg" alt="Dhokra lost-wax cast bell metal idol">
           <div class="cat-card-body">
             <h3>Metal Craft</h3>
             <p>Dhokra Lost-Wax &amp; Brass</p>
-            <span class="cat-action">View Detail Card &rarr;</span>
+            <span class="cat-action">Explore Craft &darr;</span>
           </div>
-        </article>
+        </a>
 
-        <article class="cat-card" onclick="openModal(4)" title="Click to view Kolhapuri Leather Detail Card">
+        <a href="#craft-leather" class="cat-card">
           <img src="images/cat-leather.jpg" alt="Handcrafted Kolhapuri leather chappals in market shop">
           <div class="cat-card-body">
             <h3>Leather Goods</h3>
             <p>Kolhapuri Cured Hides</p>
-            <span class="cat-action">View Detail Card &rarr;</span>
+            <span class="cat-action">Explore Craft &darr;</span>
           </div>
-        </article>
+        </a>
       </div>
     </section>
 
     <!-- Pillar 2: Craft Detail Cards & Direct Buy -->
     <section id="showcase">
-      <div class="showcase-header">
-        <div>
-          <h2>Artisan Craft Showcase</h2>
-          <p class="sub-title">Traditional Techniques, Origin History &amp; GI Tag Authenticity</p>
-        </div>
-        <div class="slider-arrows">
-          <button type="button" class="arrow-btn" onclick="slideCrafts(-1)" title="Previous craft" aria-label="Slide Left">&#10094;</button>
-          <button type="button" class="arrow-btn" onclick="slideCrafts(1)" title="Next craft" aria-label="Slide Right">&#10095;</button>
-        </div>
-      </div>
+      <h2>Artisan Craft Showcase</h2>
+      <p class="sub-title">Traditional Techniques, Origin History &amp; GI Tag Authenticity</p>
 
-      <div class="craft-slider" id="craft-slider">
+      <div class="craft-grid">
         <!-- 1. Handloom -->
-        <article class="craft-card" id="craft-card-0">
-          <div class="craft-thumb" onclick="openModal(0)" title="Click to open detail card" style="cursor: pointer;">
+        <article class="craft-card" id="craft-pashmina">
+          <div class="craft-thumb">
             <img src="images/craft-pashmina.jpg" alt="Authentic Kashmir Pashmina Shawl with elephant weave">
             <span class="gi-tag">GI Tag #GI-46</span>
           </div>
@@ -138,14 +130,14 @@
             </div>
             <div class="card-actions">
               <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20the%20Kashmir%20Pashmina%20Shawl%20(GI-46)%20at%20fair%20price%20Rs.6500" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
-              <button type="button" class="btn-guide" onclick="openModal(0)">Detail Card</button>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
         <!-- 2. Ceramic -->
-        <article class="craft-card" id="craft-card-1">
-          <div class="craft-thumb" onclick="openModal(1)" title="Click to open detail card" style="cursor: pointer;">
+        <article class="craft-card" id="craft-pottery">
+          <div class="craft-thumb">
             <img src="images/craft-pottery.jpg" alt="Jaipur Blue Glazed Pottery museum exhibit">
             <span class="gi-tag">GI Tag #GI-29</span>
           </div>
@@ -162,14 +154,14 @@
             </div>
             <div class="card-actions">
               <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Jaipur%20Blue%20Pottery%20(GI-29)%20at%20fair%20price%20Rs.850" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
-              <button type="button" class="btn-guide" onclick="openModal(1)">Detail Card</button>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
         <!-- 3. Wood -->
-        <article class="craft-card" id="craft-card-2">
-          <div class="craft-thumb" onclick="openModal(2)" title="Click to open detail card" style="cursor: pointer;">
+        <article class="craft-card" id="craft-wood">
+          <div class="craft-thumb">
             <img src="images/craft-wood.jpg" alt="Heritage hand-carved wood panels at Crafts Museum">
             <span class="gi-tag">GI Tag #GI-499</span>
           </div>
@@ -186,14 +178,14 @@
             </div>
             <div class="card-actions">
               <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Saharanpur%20Wood%20Craft%20(GI-499)%20at%20fair%20price%20Rs.650" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
-              <button type="button" class="btn-guide" onclick="openModal(2)">Detail Card</button>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
         <!-- 4. Metal -->
-        <article class="craft-card" id="craft-card-3">
-          <div class="craft-thumb" onclick="openModal(3)" title="Click to open detail card" style="cursor: pointer;">
+        <article class="craft-card" id="craft-metal">
+          <div class="craft-thumb">
             <img src="images/craft-metal.jpg" alt="Dhokra lost-wax tribal cast brass sculpture">
             <span class="gi-tag">GI Tag #GI-83</span>
           </div>
@@ -210,14 +202,14 @@
             </div>
             <div class="card-actions">
               <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Dhokra%20Bell%20Metal%20(GI-83)%20at%20fair%20price%20Rs.1450" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
-              <button type="button" class="btn-guide" onclick="openModal(3)">Detail Card</button>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
 
         <!-- 5. Leather -->
-        <article class="craft-card" id="craft-card-4">
-          <div class="craft-thumb" onclick="openModal(4)" title="Click to open detail card" style="cursor: pointer;">
+        <article class="craft-card" id="craft-leather">
+          <div class="craft-thumb">
             <img src="images/craft-leather.jpg" alt="Traditional Kolhapuri handcrafted leather chappal at Bata Shoe Museum">
             <span class="gi-tag">GI Tag #GI-625</span>
           </div>
@@ -234,7 +226,7 @@
             </div>
             <div class="card-actions">
               <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Kolhapuri%20Leather%20Chappals%20(GI-625)%20at%20fair%20price%20Rs.1200" class="btn-buy" target="_blank">Buy Direct &rarr;</a>
-              <button type="button" class="btn-guide" onclick="openModal(4)">Detail Card</button>
+              <a href="#prices" class="btn-guide">Price Guide</a>
             </div>
           </div>
         </article>
@@ -401,230 +393,5 @@
     </address>
     <small>&copy; 2026 Vazha Byte. All rights reserved. &bull; CSE326</small>
   </footer>
-
-  <!-- Artisan Craft Detail Card Modals (Pillar 2 Interactive Feature) -->
-  <!-- 0. Pashmina Modal -->
-  <div id="modal-0" class="craft-modal-overlay" onclick="if(event.target===this)closeModal(0)">
-    <div class="craft-modal-card">
-      <button type="button" class="modal-close" onclick="closeModal(0)" aria-label="Close">&times;</button>
-      <div class="modal-grid">
-        <div class="modal-media">
-          <img src="images/craft-pashmina.jpg" alt="Kashmir Pashmina Shawl">
-          <span class="gi-tag">GI Tag #GI-46</span>
-        </div>
-        <div class="modal-info">
-          <span class="modal-category">Handloom Textiles</span>
-          <h3>Kashmir Pashmina Shawl</h3>
-          <div class="modal-specs">
-            <div class="spec-block">
-              <strong>Traditional Technique:</strong>
-              <p>Hand-spun Changthangi fleece on wooden loom (<em>Yender</em>). Takes 180+ artisan hours per shawl.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Origin History:</strong>
-              <p>15th-century royal patronage under Sultan Zain-ul-Abidin; prized by Mughal emperors and French royalty.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Authenticity Test:</strong>
-              <p>Ultra-fine 12–14 micron fiber count; passes smoothly through an unbroken finger ring without friction.</p>
-            </div>
-          </div>
-          <div class="modal-footer">
-            <div class="modal-price">
-              <span class="label">Fair Benchmark Price:</span>
-              <span class="price-val">&#8377;6,500</span>
-            </div>
-            <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20the%20Kashmir%20Pashmina%20Shawl%20(GI-46)%20at%20fair%20price%20Rs.6500" target="_blank" class="btn-buy">Buy Direct on WhatsApp &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 1. Jaipur Blue Pottery Modal -->
-  <div id="modal-1" class="craft-modal-overlay" onclick="if(event.target===this)closeModal(1)">
-    <div class="craft-modal-card">
-      <button type="button" class="modal-close" onclick="closeModal(1)" aria-label="Close">&times;</button>
-      <div class="modal-grid">
-        <div class="modal-media">
-          <img src="images/craft-pottery.jpg" alt="Jaipur Blue Glazed Pottery">
-          <span class="gi-tag">GI Tag #GI-29</span>
-        </div>
-        <div class="modal-info">
-          <span class="modal-category">Ceramic Pottery</span>
-          <h3>Jaipur Blue Glazed Pottery</h3>
-          <div class="modal-specs">
-            <div class="spec-block">
-              <strong>Traditional Technique:</strong>
-              <p>Clay-free formula using ground quartz, recycled glass frit, natural gum, and cobalt mineral oxides.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Origin History:</strong>
-              <p>Turko-Persian glazed craft introduced to Jaipur by Maharaja Sawai Ram Singh II in the 19th century.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Authenticity Test:</strong>
-              <p>Semi-translucent luster; produces a crisp, clear ringing acoustic chime when gently tapped.</p>
-            </div>
-          </div>
-          <div class="modal-footer">
-            <div class="modal-price">
-              <span class="label">Fair Benchmark Price:</span>
-              <span class="price-val">&#8377;850</span>
-            </div>
-            <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Jaipur%20Blue%20Pottery%20(GI-29)%20at%20fair%20price%20Rs.850" target="_blank" class="btn-buy">Buy Direct on WhatsApp &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 2. Wood Craft Modal -->
-  <div id="modal-2" class="craft-modal-overlay" onclick="if(event.target===this)closeModal(2)">
-    <div class="craft-modal-card">
-      <button type="button" class="modal-close" onclick="closeModal(2)" aria-label="Close">&times;</button>
-      <div class="modal-grid">
-        <div class="modal-media">
-          <img src="images/craft-wood.jpg" alt="Saharanpur Carved Wood Panels">
-          <span class="gi-tag">GI Tag #GI-499</span>
-        </div>
-        <div class="modal-info">
-          <span class="modal-category">Wood Carvings</span>
-          <h3>Saharanpur Carved Wood Panels</h3>
-          <div class="modal-specs">
-            <div class="spec-block">
-              <strong>Traditional Technique:</strong>
-              <p>Hand-chiseled openwork floral <em>jali</em> and deep relief carving in seasoned Sheesham rosewood.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Origin History:</strong>
-              <p>400-year continuous guild lineage founded by imperial Mughal court architectural master woodcarvers.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Authenticity Test:</strong>
-              <p>Tactile natural wood grain with organic beeswax finish; zero synthetic veneers or toxic lacquers.</p>
-            </div>
-          </div>
-          <div class="modal-footer">
-            <div class="modal-price">
-              <span class="label">Fair Benchmark Price:</span>
-              <span class="price-val">&#8377;650</span>
-            </div>
-            <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Saharanpur%20Wood%20Craft%20(GI-499)%20at%20fair%20price%20Rs.650" target="_blank" class="btn-buy">Buy Direct on WhatsApp &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 3. Dhokra Metal Modal -->
-  <div id="modal-3" class="craft-modal-overlay" onclick="if(event.target===this)closeModal(3)">
-    <div class="craft-modal-card">
-      <button type="button" class="modal-close" onclick="closeModal(3)" aria-label="Close">&times;</button>
-      <div class="modal-grid">
-        <div class="modal-media">
-          <img src="images/craft-metal.jpg" alt="Dhokra Lost-Wax Bell Metal">
-          <span class="gi-tag">GI Tag #GI-83</span>
-        </div>
-        <div class="modal-info">
-          <span class="modal-category">Metal Craft</span>
-          <h3>Dhokra Lost-Wax Bell Metal</h3>
-          <div class="modal-specs">
-            <div class="spec-block">
-              <strong>Traditional Technique:</strong>
-              <p>Ancient non-ferrous lost-wax (<em>cire-perdue</em>) casting utilizing hand-rolled pure beeswax threads over clay core.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Origin History:</strong>
-              <p>4,000-year-old unbroken tribal metalcraft tradition tracing directly to Mohenjo-daro.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Authenticity Test:</strong>
-              <p>Each figurine is a singular original; the clay mold is irreversibly shattered during extraction.</p>
-            </div>
-          </div>
-          <div class="modal-footer">
-            <div class="modal-price">
-              <span class="label">Fair Benchmark Price:</span>
-              <span class="price-val">&#8377;1,450</span>
-            </div>
-            <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Dhokra%20Bell%20Metal%20(GI-83)%20at%20fair%20price%20Rs.1450" target="_blank" class="btn-buy">Buy Direct on WhatsApp &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 4. Kolhapuri Leather Modal -->
-  <div id="modal-4" class="craft-modal-overlay" onclick="if(event.target===this)closeModal(4)">
-    <div class="craft-modal-card">
-      <button type="button" class="modal-close" onclick="closeModal(4)" aria-label="Close">&times;</button>
-      <div class="modal-grid">
-        <div class="modal-media">
-          <img src="images/craft-leather.jpg" alt="Kolhapuri Leather Chappals">
-          <span class="gi-tag">GI Tag #GI-625</span>
-        </div>
-        <div class="modal-info">
-          <span class="modal-category">Leather Goods</span>
-          <h3>Kolhapuri Leather Chappals</h3>
-          <div class="modal-specs">
-            <div class="spec-block">
-              <strong>Traditional Technique:</strong>
-              <p>Organic vegetable tanning with babool bark; hand-braided leather cord stitching without nails or iron.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Origin History:</strong>
-              <p>13th-century heritage footwear patronized by the royal rulers of Kolhapur and Chhatrapati Shahu Maharaj.</p>
-            </div>
-            <div class="spec-block">
-              <strong>Authenticity Test:</strong>
-              <p>Hand-punched braided straps, zero chemical synthetic glue; distinct earthy herbal fragrance.</p>
-            </div>
-          </div>
-          <div class="modal-footer">
-            <div class="modal-price">
-              <span class="label">Fair Benchmark Price:</span>
-              <span class="price-val">&#8377;1,200</span>
-            </div>
-            <a href="https://wa.me/917012767546?text=Hi%20Joshua,%20I%20want%20to%20buy%20Kolhapuri%20Leather%20Chappals%20(GI-625)%20at%20fair%20price%20Rs.1200" target="_blank" class="btn-buy">Buy Direct on WhatsApp &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Simplified Vanilla JavaScript (CSE326 DOM Scripting) -->
-  <script>
-    // 1. Horizontal Slider Navigation (Scrolls 320px left or right)
-    function slideCrafts(direction) {
-      document.getElementById('craft-slider').scrollBy({ left: direction * 320, behavior: 'smooth' });
-    }
-
-    // 2. Open Artisan Craft Detail Card Modal
-    function openModal(id) {
-      var m = document.getElementById('modal-' + id);
-      if (m) {
-        m.style.display = 'flex';
-        m.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    }
-
-    // 3. Close Artisan Craft Detail Card Modal
-    function closeModal(id) {
-      var m = document.getElementById('modal-' + id);
-      if (m) {
-        m.style.display = 'none';
-        m.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-    }
-
-    // Explicit global bindings for inline HTML onclick handlers
-    window.openModal = openModal;
-    window.closeModal = closeModal;
-    window.openCraftModal = openModal;
-    window.closeCraftModal = closeModal;
-  </script>
 </body>
 </html>
